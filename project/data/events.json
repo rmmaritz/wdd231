@@ -1,0 +1,31 @@
+{
+  "events": [
+    {
+      "title": "Pretoria Dance Showcase",
+      "date": "2027-03-14",
+      "venue": "Atterbury Theatre",
+      "host": "Dance Power Academy",
+      "image": "images/studios/dancepowershow.webp",
+      "description": "Join us for an unforgettable evening of dance at the Pretoria Dance Showcase, featuring stunning performances from our talented students.",
+      "featured": true
+    },
+    {
+      "title": "Love of Dance Showcase",
+      "date": "2027-05-22",
+      "venue": "Atterbury Theatre",
+      "host": "Carol Dance Studio",
+      "image": "images/studios/lovedanceshow.webp",
+      "description": "Experience the magic of dance at the Love of Dance Showcase, where creativity meets artistry in a celebration of movement.",
+      "featured": true
+    },
+    {
+      "title": "Moana Theatre",
+      "date": "2026-12-14",
+      "venue": "Irene Theatre",
+      "host": "Mike Theatre Company",
+      "image": "images/studios/moana.webp",
+      "description": "Join us for a night of theatrical excellence at the Moana Theatre, showcasing the best of local talent.",
+      "featured": true
+    }
+  ]
+}

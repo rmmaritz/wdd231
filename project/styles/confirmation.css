@@ -1,0 +1,16 @@
+.confirmation-page {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 2rem;
+}
+
+.submission-card {
+  background-color:
+   var(--background-color);
+  padding: 2rem;
+  border-radius:
+    var(--border-radius);
+  box-shadow:
+    var(--shadow-light);
+  margin-bottom: 2rem;
+}

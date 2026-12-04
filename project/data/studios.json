@@ -1,0 +1,28 @@
+{
+  "studios": [
+    {
+      "name": "Dance Power Academy",
+      "city": "Pretoria",
+      "styles": "Ballet, Contemporary",
+      "image": "images/studios/dancepower.webp",
+      "website": "https://dancepoweracademy.co.za",
+      "featured": true
+    },
+    {
+      "name": "Carol Dance Studio",
+      "city": "Pretoria",
+      "styles": "Ballet, Contemporary",
+      "image": "images/studios/caroldance.webp",
+      "website": "https://cdwdance.co.za/",
+      "featured": true
+    },
+{
+      "name": "Love of Dance Academy",
+      "city": "Pretoria",
+      "styles": "Ballet, Contemporary",
+      "image": "images/studios/lovedance.webp",
+      "website": "https://loda.dance/",
+      "featured": true
+    }
+  ]
+}

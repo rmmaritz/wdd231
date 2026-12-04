@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="author" content="Rory O'Connell-Maritz">
+  <meta name="description"
+    content="Dance Your Sox Off Suppliers provides dancewear, accessories, studio resources, and event information for dancers across South Africa.">
+
+  <meta property="og:title" content="Dance Your Sox Off Suppliers">
+  <meta property="og:description" content="Quality dancewear, accessories, studio resources and dance event listings.">
+  <meta property="og:image" content="images/logo.webp">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="images/flamenco.ico">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&family=Dancing+Script&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/home.css">
+  <link rel="stylesheet" href="styles/home-large.css">
+
+  <script src="scripts/base.js" defer></script>
+  <script src="scripts/home.js" type="module"></script>
+
+
+  <title>Dance Your Sox Off Suppliers | Home</title>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="images/logo.webp" alt="Dance Your Sox Off Suppliers Logo">
+    </div>
+
+    <nav class="nav">
+      <button id="menu-toggle" aria-label="Open menu">☰</button>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">Product Catalog</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="contact.html">Contact & Ordering</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Dance Your Sox Off Suppliers</h1>
+
+        <p>
+          Dancewear, accessories, studio resources,
+          and events for the South African dance community.
+        </p>
+
+        <a href="products.html" class="accent-btn">
+          Shop Now
+        </a>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <h2>Quote of the Day</h2>
+      <blockquote id="quote-text">
+        Loading inspiration...
+      </blockquote>
+      <p id="quote-author"></p>
+    </section>
+
+    <section class="newsletter">
+      <h2>Stay Connected</h2>
+      <p>
+        Receive updates about new products,
+        studio listings, and upcoming dance events.
+      </p>
+      <form id="newsletter-form">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <button type="submit" class="outline-btn">
+          Subscribe
+        </button>
+      </form>
+    </section>
+
+    <section class="featured">
+      <h2>Featured Products</h2>
+      <p>
+        A selection of products chosen just for you.
+      </p>
+      <div id="featured-products" class="product-grid">
+      </div>
+    </section>
+
+    <section class="community-highlights">
+
+      <div class="featured-studio">
+        <h2>Featured Dance Studio</h2>
+        <div id="featured-studio-card"></div>
+      </div>
+
+      <div class="featured-event">
+        <h2>Upcoming Event</h2>
+        <div id="featured-event-card"></div>
+      </div>
+
+    </section>
+
+    <section class="about">
+      <h2>About Us</h2>
+      <p>
+        Dance Your Sox Off Suppliers serves
+        dancers, teachers, studios, and event organisers
+        throughout South Africa. We provide quality
+        dancewear, accessories, resources, and a growing
+        community directory connecting dancers with
+        studios and events.
+      </p>
+    </section>
+
+    <section class="resources-home">
+      <h2>Resources</h2>
+      <p>
+        Access quick information about sizing
+        and product care.
+      </p>
+      <div class="resource-buttons">
+        <button id="open-size-guide" class="accent-btn">
+          Size Guide
+        </button>
+        <button id="open-care-guide" class="accent-btn">
+          Care Instructions
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="size-dialog">
+    <h2>Dancewear Size Guide</h2>
+    <table class="size-table">
+      <thead>
+        <tr>
+          <th>Size</th>
+          <th>Bust</th>
+          <th>Waist</th>
+          <th>Hips</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>XS</td>
+          <td>76-81</td>
+          <td>58-63</td>
+          <td>83-88</td>
+        </tr>
+
+        <tr>
+          <td>S</td>
+          <td>82-87</td>
+          <td>64-69</td>
+          <td>89-94</td>
+        </tr>
+
+        <tr>
+          <td>M</td>
+          <td>88-93</td>
+          <td>70-75</td>
+          <td>95-100</td>
+        </tr>
+
+        <tr>
+          <td>L</td>
+          <td>94-99</td>
+          <td>76-81</td>
+          <td>101-106</td>
+        </tr>
+
+        <tr>
+          <td>XL</td>
+          <td>100-105</td>
+          <td>82-87</td>
+          <td>107-112</td>
+        </tr>
+      </tbody>
+
+    </table>
+
+    <button id="close-size-guide" class="close-dialog-btn">
+      ✕
+    </button>
+  </dialog>
+
+  <dialog id="care-dialog">
+    <h2>Care Instructions</h2>
+    <ul class="care-list">
+      <li>Hand wash in cold water.</li>
+      <li>Use mild detergent.</li>
+      <li>Avoid bleach and fabric softeners.</li>
+      <li>Lay garments flat to dry.</li>
+      <li>Avoid direct heat and tumble drying.</li>
+      <li>Store in a cool, dry place.</li>
+    </ul>
+
+    <button id="close-care-guide" class="close-dialog-btn">
+      ✕
+    </button>
+  </dialog>
+
+  <dialog id="product-dialog" class="product-modal"></dialog>
+
+  <footer>
+    <div class="social-links">
+      <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn">
+        <img src="images/linkedin.svg" alt="LinkedIn">
+      </a>
+
+      <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+        <img src="images/facebook.svg" alt="Facebook">
+      </a>
+
+      <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+        <img src="images/instagram.svg" alt="Instagram">
+      </a>
+
+      <a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+        <img src="images/youtube.svg" alt="YouTube">
+      </a>
+    </div>
+
+    <p>
+      &copy;
+      <span id="currentyear"></span>
+      Dance Your Sox Off Suppliers
+    </p>
+
+    <p>
+      South Africa
+    </p>
+
+    <p>
+      <a href="attributions.html">
+        Attributions
+      </a>
+      |
+      <a href="video-link">
+        Project Demonstration Video
+      </a>
+    </p>
+
+    <p>
+      Last Modified:
+      <span id="lastmodifieddate"></span>
+    </p>
+
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&family=Dancing+Script&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/contact.css">
+  <link rel="stylesheet" href="styles/contact-large.css">
+
+  <script src="scripts/base.js" defer></script>
+  <script src="scripts/contact.js" defer></script>
+
+  <meta name="author" content="Rory O'Connell-Maritz">
+  <meta name="description" content="Contact Us and Order Online - Dance Your Sox Off Suppliers">
+  <title>Contact Us - Dance Your Sox Off Suppliers</title>
+</head>
+
+<body>
+  <header>
+    <div class="logo"><img src="images/logo.webp" alt="Logo"></div>
+    <nav class="nav">
+      <button id="menu-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Product Catalog</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="contact.html" class="active">Contact & Ordering</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+
+      <div class="hero-content">
+        <h1>Contact & Ordering</h1>
+        <p>
+          Get in touch for product enquiries,
+          studio listings, event submissions,
+          and ordering information.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-page">
+      <div class="contact-flex">
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d691.0934430448552!2d28.29473796272273!3d-25.79424703072622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9560abe7cae0e1%3A0x294ee3f49ab643e6!2s382%20Kommetjie%20Cres%2C%20Garsfontein%2C%20Pretoria%2C%200042!5e1!3m2!1sen!2sza!4v1791399743075!5m2!1sen!2sza"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+
+        <div class="contact-info">
+          <h2>Our Details</h2>
+          <p><strong>Address:</strong> 382 Kommetjie Cres, Garsfontein, Pretoria, 0042, South Africa</p>
+          <p><strong>Phone:</strong> <a href="tel:+27825638813">+27 82 563 8813</a></p>
+          <p><strong>Business Email:</strong> <a href="mailto:hello@dancesox.co.za">hello@dancesox.co.za</a></p>
+          <p><strong>Email:</strong> <a href="mailto:clmaritz@gmail.com">clmaritz@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact-section" class="contact-form">
+      <h2>Send Us an Inquiry</h2>
+      <p>
+        Use this form for product enquiries,
+        studio listings, event submissions,
+        and general questions.
+      </p>
+      <div id="form-message" class="success-message" aria-live="polite"></div>
+      <form id="contact-form" action="confirmation.html" method="get">
+        <label for="inquiry-name">
+          Your Name
+        </label>
+        <input type="text" id="inquiry-name" name="name" required>
+        <label for="inquiry-email">
+          Your Email
+        </label>
+        <input type="email" id="inquiry-email" name="email" required>
+        <label for="inquiry-subject">
+          Subject
+        </label>
+        <input type="text" id="inquiry-subject" name="subject" required>
+        <label for="inquiry-message">
+          Message
+        </label>
+        <textarea id="inquiry-message" name="message" rows="8" required>
+            </textarea>
+
+        <input type="hidden" id="request-type" name="requestType">
+        <input type="hidden" id="product-name" name="productName">
+        <button type="submit" class="accent-btn">
+          Send Inquiry
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="social-links">
+      <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn">
+        <img src="images/linkedin.svg" alt="LinkedIn">
+      </a>
+
+      <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+        <img src="images/facebook.svg" alt="Facebook">
+      </a>
+
+      <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+        <img src="images/instagram.svg" alt="Instagram">
+      </a>
+
+      <a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+        <img src="images/youtube.svg" alt="YouTube">
+      </a>
+    </div>
+
+    <p>&copy; <span id="currentyear"></span> ⫴ Dance Your Sox Off Suppliers ⫴ South Africa</p>
+    <p id="lastmodified">Last Modified: <span id="lastmodifieddate"></span></p>
+  </footer>
+</body>
+
+</html>

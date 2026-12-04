@@ -1,0 +1,82 @@
+.view-controls {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.view-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.studio-directory,
+.events-directory {
+  margin-bottom: var(--spacing-xl);
+  margin-left: var(--spacing-lg);
+  margin-right: var(--spacing-lg);
+}
+
+.get-involved {
+  margin-top: 4rem;
+  margin-left: var(--spacing-lg);
+  margin-right: var(--spacing-lg);
+}
+
+.community-submissions {
+  display: grid;
+  gap: 2rem;
+}
+
+.form-card {
+  padding: 2rem;
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-light);
+}
+
+.directory-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit,
+      minmax(320px, 1fr));
+
+  gap: 2rem;
+}
+
+.directory-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.directory-list .studio-card,
+.directory-list .event-card {
+  min-height: auto;
+  padding: 1rem;
+  align-items: center;
+}
+
+.directory-list .community-content {
+  gap: 0;
+}
+
+.directory-list .community-content p {
+  margin: 0.15rem 0;
+}
+
+.directory-list .community-image {
+  width: 90px;
+  height: 90px;
+}
+
+.directory-list .studio-card .accent-btn {
+
+  margin-top: 0.5rem;
+
+}
+
+.active-view {
+  background-color: var(--accent-color-hover);
+}

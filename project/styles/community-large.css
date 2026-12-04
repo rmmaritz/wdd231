@@ -1,0 +1,7 @@
+@media (min-width: 900px) {
+
+  .community-submissions {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}

@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": "leotard1",
+      "category": "leotards",
+      "name": "RAD Black Leotard",
+      "image": "images/leotard1.webp",
+      "description": "Comfortable and durable leotard for practice.",
+      "sizes": "8 - 14",
+      "price": "R450",
+      "style": "RAD Ballet",
+      "colour": "Black",
+      "featured": true,
+      "care": "Cold hand wash only",
+      "stock": "In Stock"
+    },
+    {
+      "id": "leotard2",
+      "category": "leotards",
+      "name": "Red Spider Strap Leotard",
+      "image": "images/leotard2.webp",
+      "description": "Spider strap leotard for stage performance.",
+      "sizes": "12 - 18",
+      "price": "R520",
+      "style": "Contemporary",
+      "colour": "Red",
+      "featured": true,
+      "care": "Cold hand wash only",
+      "stock": "Limited Stock"
+    },
+    {
+      "id": "tights1",
+      "category": "tights",
+      "name": "Footless Honey Tights",
+      "image": "images/tights1.webp",
+      "description": "Perfect for contemporary dance.",
+      "sizes": "8 - 14",
+      "price": "R180",
+      "style": "Contemporary",
+      "colour": "Honey",
+      "featured": false,
+      "care": "Machine wash cold",
+      "stock": "In Stock"
+    },
+    {
+      "id": "tights2",
+      "category": "tights",
+      "name": "Convertible Pink Tights",
+      "image": "images/tights2.webp",
+      "description": "Premium ballet tights.",
+      "sizes": "12 - 18",
+      "price": "R210",
+      "style": "Ballet",
+      "colour": "Pink",
+      "featured": true,
+      "care": "Machine wash cold",
+      "stock": "In Stock"
+    },
+    {
+      "id": "accessory1",
+      "category": "accessories",
+      "name": "Shoe Covers",
+      "image": "images/accessory1.webp",
+      "description": "Protect dance shoes while travelling.",
+      "sizes": "1 - 10",
+      "price": "R120",
+      "style": "All Dance Styles",
+      "colour": "Black",
+      "featured": false,
+      "care": "Wipe clean",
+      "stock": "In Stock"
+    },
+    {
+      "id": "accessory2",
+      "category": "accessories",
+      "name": "Hair Kit",
+      "image": "images/accessory2.webp",
+      "description": "Complete performance hair kit.",
+      "sizes": "One Size",
+      "price": "R95",
+      "style": "All Dance Styles",
+      "colour": "Multi",
+      "featured": false,
+      "care": "Store dry",
+      "stock": "In Stock"
+    }
+  ]
+}

@@ -78,5 +78,5 @@
 }
 
 .active-view {
-  background-color: var(--accent-color-hover);
+  background-color: var(--accent-color);
 }

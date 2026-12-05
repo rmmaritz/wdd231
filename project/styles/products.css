@@ -27,7 +27,7 @@
 
 .active-view {
   background-color:
-    var(--accent-color-hover);
+    var(--accent-color);
 }
 
 .product-list .product-card {
